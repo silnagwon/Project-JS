@@ -4,14 +4,14 @@ using UnityEngine;
 public class CardScripts : MonoBehaviour
 {
     public bool hover = false;
-    public Card CardData;
+    // public Card CardData;
     public int CardId;
     public string CardName;
 
     void Start()
     {
-        CardId = CardData.CardId;
-        CardName = CardData.CardName;
+        // CardId = CardData.CardId;
+        // CardName = CardData.CardName;
     }
     void Update()
     {
